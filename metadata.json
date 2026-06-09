@@ -1,0 +1,6 @@
+{
+  "name": "CiciTakip",
+  "description": "Premium luxury period tracking application with cycles, custom metrics, daily loggers, history reports, and empathetic AI chat companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
